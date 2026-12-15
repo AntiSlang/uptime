@@ -1,7 +1,7 @@
 url: https://api.antislang.com/bots_status.php?check=emojisongbot
-status: down
-code: 503
-responseTime: 560
-lastUpdated: 2026-12-14T16:46:04.418Z
+status: up
+code: 200
+responseTime: 501
+lastUpdated: 2026-12-15T13:01:19.748Z
 startTime: 2022-11-27T14:03:13.000Z
 generator: Upptime <https://github.com/upptime/upptime>
