@@ -1,7 +1,7 @@
 url: https://api.antislang.com/bots_status.php?check=picturestovkbot
-status: down
-code: 503
-responseTime: 741
-lastUpdated: 2026-12-15T16:18:51.684Z
+status: up
+code: 200
+responseTime: 857
+lastUpdated: 2026-12-16T10:00:42.633Z
 startTime: 2022-11-27T14:03:12.000Z
 generator: Upptime <https://github.com/upptime/upptime>
