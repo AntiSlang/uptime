@@ -12,9 +12,9 @@
     "uptimeYear": "100.00%",
     "time": 946,
     "timeDay": 546,
-    "timeWeek": 719,
+    "timeWeek": 671,
     "timeMonth": 699,
-    "timeYear": 957,
+    "timeYear": 956,
     "dailyMinutesDown": {}
   },
   {
@@ -29,9 +29,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 418,
-    "timeDay": 508,
-    "timeWeek": 578,
-    "timeMonth": 530,
+    "timeDay": 507,
+    "timeWeek": 568,
+    "timeMonth": 533,
     "timeYear": 452,
     "dailyMinutesDown": {}
   },
@@ -40,17 +40,17 @@
     "url": "https://antislang.com",
     "icon": "https://icons.duckduckgo.com/ip3/antislang.com.ico",
     "slug": "anti-slang-com",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1667,
+    "time": 1668,
     "timeDay": 1442,
-    "timeWeek": 1317,
+    "timeWeek": 1301,
     "timeMonth": 1318,
-    "timeYear": 1486,
+    "timeYear": 1487,
     "dailyMinutesDown": {}
   }
 ]
